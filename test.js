@@ -1,7 +1,8 @@
-console.log("Hello world")
-// variables
-let a=90
-let b=99
-let c=a+b
-console.log("The addition of a and b is:",c);
+// console.log("Hello world")
+// // variables
+const accountId=100112
+let email="imrankhan@gmail.com"
+applicantCity="kohat" //we use it without defined dataType
+console.table([accountId,email,applicantCity]);
+
 
